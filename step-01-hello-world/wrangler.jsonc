@@ -1,0 +1,9 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Worker name; the public URL is https://learn-mcp-step-01.<your-account>.workers.dev
+  "name": "learn-mcp-step-01",
+  "main": "src/index.ts",
+  // Node.js compatibility is on by default for dates from 2026-08-04; no nodejs_compat flag.
+  "compatibility_date": "2026-11-28"
+  // No Durable Objects, no secrets, no vars: a stateless no-auth server needs none.
+}
