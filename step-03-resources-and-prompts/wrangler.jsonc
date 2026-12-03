@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Worker name; the public URL is https://learn-mcp-step-03.<your-account>.workers.dev
+  "name": "learn-mcp-step-03",
+  "main": "src/index.ts",
+  // Node.js compatibility is on by default for dates from 2026-08-04; no nodejs_compat flag.
+  "compatibility_date": "2026-11-28",
+  // Notes store: Workers KV namespace bound as NOTES. No secrets, no vars, no Durable Objects.
+  "kv_namespaces": [
+    {
+      "binding": "NOTES",
+      // Workers KV namespace id (from `npx wrangler kv namespace list` / `create NOTES`).
+      // Local `wrangler dev` and tests use local KV; this id is for remote/deploy.
+      "id": "ef818fb24f5844d2bce51489055b6fad"
+    }
+  ]
+}
